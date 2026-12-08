@@ -1,0 +1,30 @@
+site_name: tts_html_utils
+docs_dir: docs
+theme:
+  name: readthedocs
+markdown_extensions:
+  - admonition
+  - footnotes
+  - md_in_html
+plugins:
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+  - tts-github-links:
+      repo_url: https://github.com/NASA-JPL-Teamtools-Studio/tts_html_utils
+      branch: auto
+      docs_dir: docs
+  - tts-version-selector:
+      label: Version
+nav:
+  - Home: index.md
+  - Base: base.md
+  - Compiler: compiler.md
+  - List: list.md
+  - Misc: misc.md
+  - Navigation: navigation.md
+  - Plot: plot.md
+  - Table: table.md
+  - Text: text.md
+  - Agent skills: agents/README.md
