@@ -11,6 +11,9 @@ plugins:
       handlers:
         python:
           paths: [src]
+          options:
+            docstring_style: sphinx
+            show_source: false
   - tts-github-links:
       repo_url: https://github.com/NASA-JPL-Teamtools-Studio/tts_html_utils
       branch: auto
