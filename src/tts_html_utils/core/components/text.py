@@ -14,7 +14,7 @@ logger = create_logger(name='html_utils.core.components.base')
 
 class Heading1(HtmlComponentSimple):
     """
-    Heading 1 (<h1>). See HtmlComponentSimple and HtmlComponent for more information on 
+    Heading 1 (`<h1>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_hn.asp
 
     Also aliased in this libarary to H1
@@ -23,7 +23,7 @@ class Heading1(HtmlComponentSimple):
 
 class Heading2(HtmlComponentSimple):
     """
-    Heading 2 (<h2>). See HtmlComponentSimple and HtmlComponent for more information on 
+    Heading 2 (`<h2>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_hn.asp
 
     Also aliased in this library to H2
@@ -32,7 +32,7 @@ class Heading2(HtmlComponentSimple):
 
 class Heading3(HtmlComponentSimple):
     """
-    Heading 3 (<h3>). See HtmlComponentSimple and HtmlComponent for more information on 
+    Heading 3 (`<h3>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_hn.asp
 
     Also aliased in this library to H3
@@ -41,7 +41,7 @@ class Heading3(HtmlComponentSimple):
 
 class Heading4(HtmlComponentSimple):
     """
-    Heading 4 (<h4>). See HtmlComponentSimple and HtmlComponent for more information on 
+    Heading 4 (`<h4>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_hn.asp
 
     lso aliased in this library to H4
@@ -51,7 +51,7 @@ class Heading4(HtmlComponentSimple):
 
 class Heading5(HtmlComponentSimple):
     """
-    Heading 5 (<h5>). See HtmlComponentSimple and HtmlComponent for more information on 
+    Heading 5 (`<h5>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_hn.asp
 
     lso aliased in this library to H5
@@ -61,7 +61,7 @@ class Heading5(HtmlComponentSimple):
 
 class Heading6(HtmlComponentSimple):
     """
-    Heading 6 (<h6>). See HtmlComponentSimple and HtmlComponent for more information on 
+    Heading 6 (`<h6>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_hn.asp
 
     lso aliased in this library to H6
@@ -70,28 +70,28 @@ class Heading6(HtmlComponentSimple):
 
 class Paragraph(HtmlComponentSimple):
     """
-    Paragraph (<p>). See HtmlComponentSimple and HtmlComponent for more information on 
+    Paragraph (`<p>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_p.asp
     """
     TAG = 'p'
 
 class Span(HtmlComponentSimple):
     """
-    Span (<span>). See HtmlComponentSimple and HtmlComponent for more information on 
+    Span (`<span>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_span.asp
     """
     TAG = 'span'
 
 class Strong(HtmlComponentSimple):
     """
-    String (<strong>). See HtmlComponentSimple and HtmlComponent for more information on 
+    String (`<strong>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_strong.asp
     """
     TAG = 'strong'
 
 class Pre(HtmlComponentSimple):
     """
-    Preformatted (<pre>). See HtmlComponentSimple and HtmlComponent for more information on 
+    Preformatted (`<pre>`). See HtmlComponentSimple and HtmlComponent for more information on 
     parameters. https://www.w3schools.com/tags/tag_pre.asp
     """
     TAG = 'pre'

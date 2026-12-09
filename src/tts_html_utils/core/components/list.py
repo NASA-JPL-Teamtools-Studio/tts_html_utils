@@ -14,7 +14,7 @@ logger = create_logger(name='html_utils.core.components.base')
 
 class UnorderedList(HtmlComponentSimple):
     """
-    A standard bulleted list (<ul>).
+    A standard bulleted list (`<ul>`).
     
     **Concept:**
     Used for items where the order does not matter. Browsers typically 
@@ -29,7 +29,7 @@ UL = UnorderedList
 
 class OrderedList(HtmlComponentSimple):
     """
-    A numbered list (<ol>).
+    A numbered list (`<ol>`).
 
     **Concept:**
     Used for items where the sequence is important. Browsers typically render 
@@ -44,7 +44,7 @@ OL = OrderedList
 
 class ListItem(HtmlComponentSimple):
     """
-    A single row within a list (<li>).
+    A single row within a list (`<li>`).
 
     **Concept:**
     Neither `<ul>` nor `<ol>` can directly contain text. They can only contain `<li>` tags.

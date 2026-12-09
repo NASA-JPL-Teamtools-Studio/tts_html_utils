@@ -21,7 +21,7 @@ logger = create_logger(name='html_utils.core.components.base')
 #================================================
 class Cell(HtmlComponentSimple):
     """
-    A single table data cell (<td>).
+    A single table data cell (`<td>`).
     
     **Concept:**
     The atomic unit of a table. It holds the actual data (text, numbers, or other HTML).
@@ -32,7 +32,7 @@ class Cell(HtmlComponentSimple):
 
 class Row(HtmlComponentSimple):
     """
-    A table row (<tr>).
+    A table row (`<tr>`).
     
     **Concept:**
     A horizontal container that holds `Cell` objects. HTML tables are row-oriented; 
@@ -72,7 +72,7 @@ class Row(HtmlComponentSimple):
 
 class Header(HtmlComponentSimple):
     """
-    The Table Head section (<thead>).
+    The Table Head section (`<thead>`).
 
     **Concept:**
     A special row group reserved for column titles. Browsers and printers treat this 
