@@ -38,7 +38,7 @@ package-dir = {"" = "src"}
 where = ["src"]
 
 [tool.setuptools.package-data]
-"html_utils" = ["html_utils/django/templates/*", "html_utils/resources/*"]
+"tts_html_utils" = ["resources/*", "resources/*/*", "css/*/*", "django/templates/*/*"]
 
 [tool.setuptools_scm]
 version_scheme = "guess-next-dev"
