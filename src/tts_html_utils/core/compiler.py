@@ -201,9 +201,12 @@ class HtmlCompiler:
 
     def render_to_jnb_iframe(self, width='100%', height='300px'):
         """
-        Compiles the HTML and writes it to the specified file path.
+        Compiles the HTML and wraps it in an iframe for display in a Jupyter notebook.
 
-        :param filepath: The full destination path for the .html file.
+        :param width: The width of the iframe.
+        :type width: str, optional
+        :param height: The height of the iframe.
+        :type height: str, optional
         """
         escaped_html = html.escape(self.render())
         return f'''

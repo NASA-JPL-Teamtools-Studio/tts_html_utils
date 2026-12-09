@@ -1,0 +1,22 @@
+name: Publish Docs
+
+on:
+  push:
+    branches: [ "**" ]
+    tags: [ "v*" ]
+    paths:
+      - "src/**"
+      - "docs/**"
+      - "mkdocs.yml"
+      - "pyproject.toml"
+      - ".github/workflows/publish-docs.yml"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    uses: NASA-JPL-Teamtools-Studio/tts_ci_cd/.github/workflows/tts-publish-docs.yml@main
+    with:
+      tts_ci_cd_version: "0.3.4"
+      docs_title: "tts_html_utils documentation"
+    permissions:
+      contents: write
