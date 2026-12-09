@@ -1,0 +1,17 @@
+{
+  "main": {
+    "published": "2026-12-09",
+    "ref": "main",
+    "type": "branch"
+  },
+  "muszynsk-fix-pr-tests-permissions": {
+    "published": "2026-12-09",
+    "ref": "muszynsk/fix-pr-tests-permissions",
+    "type": "branch"
+  },
+  "muszynsk-pin-tts-ci-cd-v0.3.6": {
+    "published": "2026-12-09",
+    "ref": "muszynsk/pin-tts-ci-cd-v0.3.6",
+    "type": "branch"
+  }
+}

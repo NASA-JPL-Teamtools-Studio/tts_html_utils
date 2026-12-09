@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>List - tts_html_utils</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../assets/_mkdocstrings.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "List";
+        var mkdocs_page_input_path = "list.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+<meta name="tts-page-url" content="list/"></head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> tts_html_utils
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../base/">Base</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../compiler/">Compiler</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">List</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.list">list</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.list.ListItem">ListItem</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.list.OrderedList">OrderedList</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.list.PowerList">PowerList</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.list.PowerList.down_level">down_level</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.list.PowerList.line">line</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.list.PowerList.render">render</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.list.PowerList.up_level">up_level</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.list.UnorderedList">UnorderedList</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../misc/">Misc</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../navigation/">Navigation</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../plot/">Plot</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../table/">Table</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../text/">Text</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../agents/">Agent skills</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">tts_html_utils</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">List</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="list">List</h1>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_html_utils.core.components.list"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.list.ListItem" class="doc doc-heading">
+            <code>ListItem</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A single row within a list (<code>&lt;li&gt;</code>).</p>
+<p><strong>Concept:</strong>
+Neither <code>&lt;ul&gt;</code> nor <code>&lt;ol&gt;</code> can directly contain text. They can only contain <code>&lt;li&gt;</code> tags.
+This component wraps the actual content of the list entry.</p>
+<p><strong>Alias:</strong> <code>LI</code></p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.list.OrderedList" class="doc doc-heading">
+            <code>OrderedList</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A numbered list (<code>&lt;ol&gt;</code>).</p>
+<p><strong>Concept:</strong>
+Used for items where the sequence is important. Browsers typically render 
+these with numbers (1, 2, 3...) or letters (a, b, c...). Much less common
+than an unordered list.</p>
+<p><strong>Alias:</strong> <code>OL</code></p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.list.PowerList" class="doc doc-heading">
+            <code>PowerList</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponent (tts_html_utils.core.components.base.HtmlComponent)" href="../base/#tts_html_utils.core.components.base.HtmlComponent">HtmlComponent</a></code></p>
+
+
+
+        <p>A smart builder for creating complex, nested lists without the headache.</p>
+<p><strong>The Problem:</strong>
+Creating nested HTML lists is very repetative. You have to remember to open a <code>&lt;ul&gt;</code>, 
+add an <code>&lt;li&gt;</code>, open a new <code>&lt;ul&gt;</code> <em>inside</em> that <code>&lt;li&gt;</code> for the sub-items, and then 
+close everything in the exact reverse order.</p>
+<p><strong>The Solution:</strong>
+<code>PowerList</code> works like a text editor's outline mode. You simply add a line, and 
+command it to "indent" (<code>up_level</code>) or "outdent" (<code>down_level</code>). It tracks 
+where you are in the hierarchy and handles all the tag nesting for you automatically.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>children</code></b>
+                  (<code>(List, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Initial list items to populate. (Usually better to use <code>.line()</code> after init).</p>
+              </div>
+            </li>
+            <li>
+              <b><code>class_name</code></b>
+                  (<code>str | list of str, optional</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>CSS classes for the root list element.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>extra_class_name</code></b>
+                  (<code>str | list of str, optional</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Additional CSS classes to append.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code>(<span title="dict">dict</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Inline CSS styles for the root list element.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>ordered</code></b>
+                  (<code><span title="bool">bool</span></code>, default:
+                      <code>False</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>If True, renders as a numbered list (<code>&lt;ol&gt;</code>). If False, renders as bullets (<code>&lt;ul&gt;</code>). Defaults to False.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.list.PowerList.down_level" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">down_level</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Outdents the list (returns to the parent level).</p>
+<p><strong>How it works:</strong>
+Moves the internal "cursor" back up to the parent list.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.list.PowerList.line" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">line</span><span class="p">(</span><span class="n">line</span><span class="p">,</span> <span class="n">class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">extra_class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">style</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Appends a new item to the current level of the list.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>line</code></b>
+                  (<code><span title="str">str</span> | <a class="autorefs autorefs-internal" title="HtmlComponent (tts_html_utils.core.components.base.HtmlComponent)" href="../base/#tts_html_utils.core.components.base.HtmlComponent">HtmlComponent</a></code>)
+              –
+              <div class="doc-md-description">
+                <p>The content of the item (text or another HtmlComponent).</p>
+              </div>
+            </li>
+            <li>
+              <b><code>class_name</code></b>
+                  (<code>str | list of str, optional</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>CSS classes for this specific list item (<code>&lt;li&gt;</code>).</p>
+              </div>
+            </li>
+            <li>
+              <b><code>extra_class_name</code></b>
+                  (<code>str | list of str, optional</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Additional CSS classes to append.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code>(<span title="dict">dict</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Inline CSS styles for this specific list item.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.list.PowerList.render" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">render</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Converts the internal PowerList structure into standard HTML components
+(<code>UL</code>/<code>OL</code> and <code>LI</code>) and renders them to a string.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.list.PowerList.up_level" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">up_level</span><span class="p">(</span><span class="n">label</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">new_list</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">extra_class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">style</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">ordered</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Indents the list (creates a sub-list).</p>
+<p><strong>How it works:</strong>
+This creates a new list (container) and nests it inside the <em>last item</em> you added.
+The internal "cursor" moves to this new list, so subsequent <code>.line()</code> calls 
+will appear as sub-items.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>label</code></b>
+                  (<code>(<span title="str">str</span> | <a class="autorefs autorefs-internal" title="HtmlComponent (tts_html_utils.core.components.base.HtmlComponent)" href="../base/#tts_html_utils.core.components.base.HtmlComponent">HtmlComponent</a>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Optional text to place on the parent item <em>before</em> the sub-list starts.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>new_list</code></b>
+                  (<code>(<span title="tts_html_utils.core.components.list.UL">UL</span> | <span title="tts_html_utils.core.components.list.OL">OL</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>If you have already built a <code>UL</code> or <code>OL</code> object, you can pass it here to insert it.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>class_name</code></b>
+                  (<code>str | list of str, optional</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>CSS classes for the new sub-list container.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>extra_class_name</code></b>
+                  (<code>str | list of str, optional</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Additional CSS classes to append.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code>(<span title="dict">dict</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Inline CSS styles for the new sub-list container.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>ordered</code></b>
+                  (<code>(<span title="bool">bool</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>If True, the sub-list will be numbered. If False, bulleted. Defaults to the parent list's type.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.list.UnorderedList" class="doc doc-heading">
+            <code>UnorderedList</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A standard bulleted list (<code>&lt;ul&gt;</code>).</p>
+<p><strong>Concept:</strong>
+Used for items where the order does not matter. Browsers typically 
+render these with bullet points. This is also a common structural
+element that is used without looking like a literal list.</p>
+<p><strong>Alias:</strong> <code>UL</code></p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><hr />
+<p><a href="https://github.com/NASA-JPL-Teamtools-Studio/tts_html_utils/blob/main/docs/list.md" target="_blank" rel="noopener noreferrer">Edit/Comment on GitHub</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../compiler/" class="btn btn-neutral float-left" title="Compiler"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../misc/" class="btn btn-neutral float-right" title="Misc">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../compiler/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../misc/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+<style>
+.tts-version-selector { margin: 0.75em 0.809em; }
+.tts-version-selector label { display: block; font-size: 80%; color: #d9d9d9; margin-bottom: 0.25em; }
+.tts-version-selector select { width: 100%; }
+</style>
+<script>
+(function () {
+  var meta = document.querySelector('meta[name="tts-page-url"]');
+  var mount = document.querySelector('.wy-side-nav-search');
+  if (!meta || !mount || typeof fetch !== 'function') return;
+  var pageUrl = meta.getAttribute('content');
+  var path = window.location.pathname;
+  if (pageUrl && path.slice(-pageUrl.length) !== pageUrl) return;
+  var refBase = pageUrl ? path.slice(0, path.length - pageUrl.length) : path;
+  var parts = refBase.replace(/\/$/, '').split('/');
+  var currentFolder = parts.pop();
+  var rootUrl = parts.join('/') + '/';
+
+  fetch(rootUrl + 'manifest.json').then(function (response) {
+    if (!response.ok) throw new Error('no manifest');
+    return response.json();
+  }).then(function (manifest) {
+    var folders = Object.keys(manifest).sort(function (a, b) {
+      return manifest[a].ref.localeCompare(manifest[b].ref);
+    });
+    if (folders.indexOf(currentFolder) === -1) return;
+
+    var wrapper = document.createElement('div');
+    wrapper.className = 'tts-version-selector';
+    var label = document.createElement('label');
+    label.textContent = "Version";
+    var select = document.createElement('select');
+    select.setAttribute('aria-label', "Version");
+    folders.forEach(function (folder) {
+      var option = document.createElement('option');
+      option.value = folder;
+      option.textContent = manifest[folder].ref;
+      option.selected = folder === currentFolder;
+      select.appendChild(option);
+    });
+    select.addEventListener('change', function () {
+      var folder = select.value;
+      var indexUrl = rootUrl + folder + '/';
+      var target = indexUrl + pageUrl;
+      fetch(target, { method: 'HEAD' }).then(function (response) {
+        window.location.href = response.ok ? target : indexUrl;
+      }, function () {
+        window.location.href = indexUrl;
+      });
+    });
+    wrapper.appendChild(label);
+    wrapper.appendChild(select);
+    mount.appendChild(wrapper);
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>
