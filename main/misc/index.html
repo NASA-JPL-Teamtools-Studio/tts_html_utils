@@ -1,0 +1,1107 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Misc - tts_html_utils</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../assets/_mkdocstrings.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Misc";
+        var mkdocs_page_input_path = "misc.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+<meta name="tts-page-url" content="misc/"></head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> tts_html_utils
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../base/">Base</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../compiler/">Compiler</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../list/">List</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Misc</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc">misc</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Body">Body</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Button">Button</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Div">Div</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Footer">Footer</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.HTML">HTML</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Head">Head</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Header">Header</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.HorizontalBreak">HorizontalBreak</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.LineBreak">LineBreak</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Link">Link</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Script">Script</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Style">Style</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.Title">Title</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.misc.TtsFavicon">TtsFavicon</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../navigation/">Navigation</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../plot/">Plot</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../table/">Table</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../text/">Text</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../agents/">Agent skills</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">tts_html_utils</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Misc</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="misc">Misc</h1>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_html_utils.core.components.misc"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Body" class="doc doc-heading">
+            <code>Body</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>The "Canvas" of the document.</p>
+<p><strong>Concept:</strong>
+The <code>&lt;body&gt;</code> contains everything the user actually sees: text, images, buttons, 
+and tables. If you are building a component to display data, it eventually 
+lives inside here.</p>
+<p><strong>Usage Note:</strong>
+Managed automatically by the <code>HtmlCompiler</code>. You typically just add children 
+to the compiler, and it places them in the Body for you.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Button" class="doc doc-heading">
+            <code>Button</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A clickable button element.</p>
+<p><strong>Concept:</strong>
+Used for actions (like "Submit", "Calculate", "Toggle"), as opposed to Links 
+which are used for navigation.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>text</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>The label displayed on the button.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>button_type</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>&#39;button&#39;</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>The HTML behavior type. 
+- 'button': A generic clickable button (requires JS to do anything).
+- 'submit': Submits a parent form.
+- 'reset': Resets a parent form.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>kwargs</code></b>
+              –
+              <div class="doc-md-description">
+                <p>Additional keyword arguments passed to the <code>HtmlComponent</code> constructor.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Div" class="doc doc-heading">
+            <code>Div</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>The generic "Lego Brick" of the web.</p>
+<p><strong>Concept:</strong>
+The <code>&lt;div&gt;</code> (Division) is a generic container used to group other elements together 
+for styling or layout purposes. It has no semantic meaning (unlike <code>&lt;header&gt;</code> or <code>&lt;footer&gt;</code>).</p>
+<p>Most modern web layouts are essentially nested structures of Divs.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Footer" class="doc doc-heading">
+            <code>Footer</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A semantic container for the bottom of a page or section.</p>
+<p><strong>Concept:</strong>
+Usually contains copyright notices, contact info, or links to privacy policies. 
+Like <code>&lt;header&gt;</code>, this is a "semantic" tag—it behaves exactly like a <code>Div</code> 
+visually, but it tells search engines "this is the end of the content."</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.HTML" class="doc doc-heading">
+            <code>HTML</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>The root container for the entire document.</p>
+<p><strong>Concept:</strong>
+This is the outermost shell of a webpage. Every other element (Head, Body, etc.) 
+lives inside this tag.</p>
+<p><strong>Usage Note:</strong>
+You rarely need to instantiate this yourself. The <code>HtmlCompiler</code> typically 
+creates this automatically when you build a page.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Head" class="doc doc-heading">
+            <code>Head</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>The "Settings" section of the document.</p>
+<p><strong>Concept:</strong>
+The <code>&lt;head&gt;</code> contains metadata—information <em>about</em> the page rather than content 
+<em>on</em> the page. It holds the title, CSS links, scripts, and browser instructions.
+Nothing put here is displayed in the main browser window.</p>
+<p><strong>Usage Note:</strong>
+Like <code>HTML</code>, this is usually managed automatically by the <code>HtmlCompiler</code>.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Header" class="doc doc-heading">
+            <code>Header</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A semantic container for introductory content.</p>
+<p><strong>Concept:</strong>
+Not to be confused with <code>&lt;head&gt;</code>. The <code>&lt;header&gt;</code> is a visible section of the page, 
+usually containing the logo, navigation bar, and page title. It helps screen readers 
+and search engines understand the structure of your content.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.HorizontalBreak" class="doc doc-heading">
+            <code>HorizontalBreak</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSingleSimple (tts_html_utils.core.components.base.HtmlComponentSingleSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSingleSimple">HtmlComponentSingleSimple</a></code></p>
+
+
+
+        <p>A thematic break (Horizontal Rule).</p>
+<p><strong>Concept:</strong>
+Renders a horizontal line across the container. Used to visually separate 
+different topics or sections of content.</p>
+<p><strong>Alias:</strong> <code>HR</code></p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.LineBreak" class="doc doc-heading">
+            <code>LineBreak</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSingleSimple (tts_html_utils.core.components.base.HtmlComponentSingleSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSingleSimple">HtmlComponentSingleSimple</a></code></p>
+
+
+
+        <p>A forced line break.</p>
+<p><strong>Concept:</strong>
+Forces the text following it to start on a new line. </p>
+<p><strong>Usage Note:</strong>
+Use sparingly. For spacing between paragraphs, it is usually better to use 
+CSS margins or separate <code>&lt;p&gt;</code> (Paragraph) tags rather than multiple <code>&lt;br&gt;</code> tags.</p>
+<p><strong>Alias:</strong> <code>BR</code></p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Link" class="doc doc-heading">
+            <code>Link</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A hyperlink (Anchor tag).</p>
+<p><strong>Concept:</strong>
+The fundamental connector of the web. Links one page (or section) to another.</p>
+<p><strong>Alias:</strong> <code>A</code></p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>text</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>The clickable text the user sees.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>href</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>The destination URL. If None, defaults to the <code>text</code> (useful if pasting raw URLs).</p>
+              </div>
+            </li>
+            <li>
+              <b><code>new_tab</code></b>
+                  (<code>(<span title="bool">bool</span>, optional)</code>, default:
+                      <code>True</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>If True, clicking the link opens a new browser tab (<code>target="_blank"</code>). 
+If False, it navigates the current tab. Defaults to True.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>kwargs</code></b>
+              –
+              <div class="doc-md-description">
+                <p>Additional keyword arguments passed to the <code>HtmlComponent</code> constructor.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Script" class="doc doc-heading">
+            <code>Script</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A container for raw JavaScript code.</p>
+<p><strong>Concept:</strong>
+Allows you to write JavaScript logic directly within the HTML file. </p>
+<p><strong>Usage Note:</strong>
+The <code>HtmlCompiler</code> uses this to inject JS dependencies. For complex logic, 
+prefer creating <code>.js</code> files and letting the compiler link them.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Style" class="doc doc-heading">
+            <code>Style</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A container for raw CSS code.</p>
+<p><strong>Concept:</strong>
+Allows you to write CSS rules directly within the HTML file rather than linking 
+to an external <code>.css</code> file.</p>
+<p><strong>Usage Note:</strong>
+The <code>HtmlCompiler</code> uses this to inject CSS dependencies. You generally shouldn't 
+need to use this manually; prefer creating <code>.css</code> files and linking them.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.Title" class="doc doc-heading">
+            <code>Title</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>The browser tab name.</p>
+<p><strong>Concept:</strong>
+Defines the text that appears in the browser tab, bookmarks, and search engine results. 
+It does not appear in the page content itself.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.misc.TtsFavicon" class="doc doc-heading">
+            <code>TtsFavicon</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="Script (tts_html_utils.core.components.misc.Script)" href="#tts_html_utils.core.components.misc.Script">Script</a></code></p>
+
+
+
+        <p>Injects the Teamtools Studio logo into the browser tab.</p>
+<p><strong>How it works:</strong>
+Instead of requiring you to manage a physical <code>.ico</code> or <code>.png</code> file on the server, 
+this class contains the base64-encoded image data of the logo. It uses a small 
+JavaScript snippet to create the link tag dynamically and attach it to the document head.</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><hr />
+<p><a href="https://github.com/NASA-JPL-Teamtools-Studio/tts_html_utils/blob/main/docs/misc.md" target="_blank" rel="noopener noreferrer">Edit/Comment on GitHub</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../list/" class="btn btn-neutral float-left" title="List"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../navigation/" class="btn btn-neutral float-right" title="Navigation">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../list/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../navigation/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+<style>
+.tts-version-selector { margin: 0.75em 0.809em; }
+.tts-version-selector label { display: block; font-size: 80%; color: #d9d9d9; margin-bottom: 0.25em; }
+.tts-version-selector select { width: 100%; }
+</style>
+<script>
+(function () {
+  var meta = document.querySelector('meta[name="tts-page-url"]');
+  var mount = document.querySelector('.wy-side-nav-search');
+  if (!meta || !mount || typeof fetch !== 'function') return;
+  var pageUrl = meta.getAttribute('content');
+  var path = window.location.pathname;
+  if (pageUrl && path.slice(-pageUrl.length) !== pageUrl) return;
+  var refBase = pageUrl ? path.slice(0, path.length - pageUrl.length) : path;
+  var parts = refBase.replace(/\/$/, '').split('/');
+  var currentFolder = parts.pop();
+  var rootUrl = parts.join('/') + '/';
+
+  fetch(rootUrl + 'manifest.json').then(function (response) {
+    if (!response.ok) throw new Error('no manifest');
+    return response.json();
+  }).then(function (manifest) {
+    var folders = Object.keys(manifest).sort(function (a, b) {
+      return manifest[a].ref.localeCompare(manifest[b].ref);
+    });
+    if (folders.indexOf(currentFolder) === -1) return;
+
+    var wrapper = document.createElement('div');
+    wrapper.className = 'tts-version-selector';
+    var label = document.createElement('label');
+    label.textContent = "Version";
+    var select = document.createElement('select');
+    select.setAttribute('aria-label', "Version");
+    folders.forEach(function (folder) {
+      var option = document.createElement('option');
+      option.value = folder;
+      option.textContent = manifest[folder].ref;
+      option.selected = folder === currentFolder;
+      select.appendChild(option);
+    });
+    select.addEventListener('change', function () {
+      var folder = select.value;
+      var indexUrl = rootUrl + folder + '/';
+      var target = indexUrl + pageUrl;
+      fetch(target, { method: 'HEAD' }).then(function (response) {
+        window.location.href = response.ok ? target : indexUrl;
+      }, function () {
+        window.location.href = indexUrl;
+      });
+    });
+    wrapper.appendChild(label);
+    wrapper.appendChild(select);
+    mount.appendChild(wrapper);
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>

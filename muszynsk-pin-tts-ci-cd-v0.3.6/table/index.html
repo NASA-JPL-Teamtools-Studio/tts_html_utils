@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="en" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Table - tts_html_utils</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../assets/_mkdocstrings.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Table";
+        var mkdocs_page_input_path = "table.md";
+        var mkdocs_page_url = null;
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+<meta name="tts-page-url" content="table/"></head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> tts_html_utils
+        </a>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Navigation menu">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Home</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../base/">Base</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../compiler/">Compiler</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../list/">List</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../misc/">Misc</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../navigation/">Navigation</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../plot/">Plot</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Table</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.table">table</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.table.Cell">Cell</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.table.Header">Header</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.table.Header.render_content">render_content</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.table.PowerTable">PowerTable</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.table.PowerTable.add_header">add_header</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.table.PowerTable.add_row">add_row</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.table.PowerTable.add_superheader">add_superheader</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.table.PowerTable.render">render</a>
+    </li>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.table.PowerTable.render_content">render_content</a>
+    </li>
+        </ul>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.table.Row">Row</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#tts_html_utils.core.components.table.Superheader">Superheader</a>
+        <ul>
+    <li class="toctree-l3"><a class="reference internal" href="#tts_html_utils.core.components.table.Superheader.render_content">render_content</a>
+    </li>
+        </ul>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../text/">Text</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../agents/">Agent skills</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Mobile navigation menu">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">tts_html_utils</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Docs"></a></li>
+      <li class="breadcrumb-item active">Table</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="table">Table</h1>
+
+
+<div class="doc doc-object doc-module">
+
+
+
+<a id="tts_html_utils.core.components.table"></a>
+    <div class="doc doc-contents first">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.table.Cell" class="doc doc-heading">
+            <code>Cell</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A single table data cell (<code>&lt;td&gt;</code>).</p>
+<p><strong>Concept:</strong>
+The atomic unit of a table. It holds the actual data (text, numbers, or other HTML).</p>
+<p><strong>Alias:</strong> <code>TD</code> (conceptually, though not explicitly aliased in python)</p>
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.table.Header" class="doc doc-heading">
+            <code>Header</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>The Table Head section (<code>&lt;thead&gt;</code>).</p>
+<p><strong>Concept:</strong>
+A special row group reserved for column titles. Browsers and printers treat this 
+differently than the body (e.g., repeating the header on every page of a printout).</p>
+<p><strong>Note:</strong> While you can use this class manually, <code>PowerTable</code> creates this automatically 
+via the <code>add_header</code> method.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>column_names</code></b>
+                  (<code>List[<span title="str">str</span>]</code>)
+              –
+              <div class="doc-md-description">
+                <p>A list of strings to be used as column titles.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>class_name</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>CSS classes for the header row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>extra_class_name</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Additional CSS classes.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code>(<span title="dict">dict</span>, optional)</code>, default:
+                      <code>{}</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Inline CSS styles.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>add_filters</code></b>
+                  (<code><span title="bool">bool</span></code>, default:
+                      <code>False</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>If True, injects <code>&lt;input&gt;</code> boxes for column filtering. 
+Used internally by <code>PowerTable</code> when filtering is enabled.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.table.Header.render_content" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">render_content</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Internal render hook.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.table.PowerTable" class="doc doc-heading">
+            <code>PowerTable</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponent (tts_html_utils.core.components.base.HtmlComponent)" href="../base/#tts_html_utils.core.components.base.HtmlComponent">HtmlComponent</a></code></p>
+
+
+
+        <p>The "Swiss Army Knife" of tables.</p>
+<p><strong>Concept:</strong>
+Building tables tag-by-tag (<code>&lt;table&gt;</code>, <code>&lt;thead&gt;</code>, <code>&lt;tbody&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;td&gt;</code>...) 
+is tedious. <code>PowerTable</code> allows you to pass a list of Python dictionaries or tuples, 
+and it automatically constructs the full HTML structure.</p>
+<p><strong>Advanced Features:</strong>
+It supports "Expandable Rows" (accordion details), sorting, and filtering via 
+pre-packaged JavaScript libraries included in this module.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>column_fields</code></b>
+                  (<code>(List[<span title="str">str</span>], optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>A list of keys (e.g. <code>['name', 'age']</code>) to extract from <code>row_data</code> dictionaries.
+If None, it infers them from the keys of the first row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>row_data</code></b>
+                  (<code>(List[<span title="dict">dict</span>] | List[<span title="tuple">tuple</span>], optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>The actual data to display.
+<strong>Format 1 (Simple):</strong> A list of dicts: <code>[{'name': 'Bob'}, {'name': 'Alice'}]</code>.
+<strong>Format 2 (Expandable):</strong> A list of tuples: <code>[(primary_data_dict, hidden_details_html)]</code>.
+If the second element of the tuple is not None, a hidden detail row is created 
+that expands when the user clicks the main row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>class_name</code></b>
+                  (<code>(<span title="str">str</span> | <a class="autorefs autorefs-internal" title="tts_html_utils.core.components.list" href="../list/#tts_html_utils.core.components.list">list</a>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>CSS class for the table. Defaults to <code>['power-table', 'alternating', 'sticky-header']</code>.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>extra_class_name</code></b>
+                  (<code>(<span title="str">str</span> | <a class="autorefs autorefs-internal" title="tts_html_utils.core.components.list" href="../list/#tts_html_utils.core.components.list">list</a>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Additional CSS classes.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>id</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Unique ID. If None, a UUID is generated automatically (required for JS features).</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code>(<span title="dict">dict</span>, optional)</code>, default:
+                      <code>{&#39;text-align&#39;: &#39;left&#39;}</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Inline CSS styles. Defaults to <code>{'text-align': 'left', 'border': '2px black solid'}</code>.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>row_styles</code></b>
+                  (<code>(List[<span title="dict">dict</span>], optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>A list of style dicts, one for each row in <code>row_data</code>.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>cell_classes</code></b>
+                  (<code>(List, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>A list of class strings/lists, one for each row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>cell_styles</code></b>
+                  (<code>(List, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>A list of style dicts, one for each row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>add_filters</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Enables search inputs in the header. Options: <code>'local'</code>, <code>'django'</code>, or None.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>add_sorting</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Enables column sorting. Options: <code>'local'</code>, <code>'django'</code>, or None.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>add_pagination</code></b>
+                  (<code>(<span title="bool">bool</span>, optional)</code>, default:
+                      <code>False</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Enables local pagination controls.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>page_size</code></b>
+                  (<code>(<span title="int">int</span>, optional)</code>, default:
+                      <code>25</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Number of rows shown per page when pagination is enabled.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.table.PowerTable.add_header" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">add_header</span><span class="p">(</span><span class="n">column_names</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">extra_class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">style</span><span class="o">=</span><span class="p">{})</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Adds a Header object to the PowerTable.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>column_names</code></b>
+                  (<code>(List[<span title="str">str</span>], optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Cell contents for the cells in the thead row.
+If None, defaults to the capitalized keys from <code>col_fields</code>.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>class_name</code></b>
+                  (<code><span title="str">str</span></code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Primary CSS class</p>
+              </div>
+            </li>
+            <li>
+              <b><code>extra_class_name</code></b>
+                  (<code><span title="str">str</span></code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Secondary CSS class</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code><span title="dict">dict</span></code>, default:
+                      <code>{}</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Dictionary of element-level CSS styles</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.table.PowerTable.add_row" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">add_row</span><span class="p">(</span><span class="n">row</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">row_class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">row_extra_class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">style</span><span class="o">=</span><span class="p">{},</span> <span class="n">cell_classes</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">cell_styles</span><span class="o">=</span><span class="kc">None</span><span class="p">)</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Manually appends a Row object to the PowerTable.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>row</code></b>
+                  (<code>Row, list, | dict</code>)
+              –
+              <div class="doc-md-description">
+                <p>Can be an existing <code>Row</code> object, or a list/dict of data to convert into a Row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>id</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>HTML id, should be unique among all HTML elements.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>row_class_name</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>CSS class for just this row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>row_extra_class_name</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Secondary CSS class for just this row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code>(<span title="dict">dict</span>, optional)</code>, default:
+                      <code>{}</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Dictionary of element-level CSS styles.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>cell_classes</code></b>
+                  (<code>(List, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>List of classes to be applied to each cell in this row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>cell_styles</code></b>
+                  (<code>(List, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>List of CSS styles to be applied to each cell in this row.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.table.PowerTable.add_superheader" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">add_superheader</span><span class="p">(</span><span class="n">text</span><span class="p">,</span> <span class="n">class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">extra_class_name</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">collapsible</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">default_closed</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">style</span><span class="o">=</span><span class="p">{})</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Adds a SuperHeader (title row) object to the PowerTable.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>text</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>The text to display.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>class_name</code></b>
+                  (<code><span title="str">str</span></code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Primary CSS class</p>
+              </div>
+            </li>
+            <li>
+              <b><code>extra_class_name</code></b>
+                  (<code><span title="str">str</span></code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Secondary CSS class</p>
+              </div>
+            </li>
+            <li>
+              <b><code>collapsible</code></b>
+                  (<code><span title="bool">bool</span></code>, default:
+                      <code>False</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Whether clicking the header toggles visibility of the table body.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>default_closed</code></b>
+                  (<code><span title="bool">bool</span></code>, default:
+                      <code>False</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Initial state if collapsible is True.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code><span title="dict">dict</span></code>, default:
+                      <code>{}</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Dictionary of element-level CSS styles</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.table.PowerTable.render" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">render</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Converts the python objects into rendered HTML.</p>
+<p>This method uses a dedicated Jinja2 template (<code>table.html</code>) to ensure 
+headers, superheaders, and sorting/filtering inputs are placed correctly.</p>
+
+
+    </div>
+
+</div>
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.table.PowerTable.render_content" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">render_content</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Internal render hook.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.table.Row" class="doc doc-heading">
+            <code>Row</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A table row (<code>&lt;tr&gt;</code>).</p>
+<p><strong>Concept:</strong>
+A horizontal container that holds <code>Cell</code> objects. HTML tables are row-oriented; 
+you cannot define columns directly, only rows of cells.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>children</code></b>
+                  (<code>(List, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>The contents of the row. Can be <code>Cell</code> objects, strings, or numbers.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>class_name</code></b>
+                  (<code>str | list of str, optional</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>CSS classes for the row.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>extra_class_name</code></b>
+                  (<code>str | list of str, optional</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Additional CSS classes to append.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>tag</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>The HTML tag. Defaults to 'tr'. (Rarely needs changing).</p>
+              </div>
+            </li>
+            <li>
+              <b><code>id</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>HTML id attribute.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code>(<span title="dict">dict</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Inline CSS styles.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>apply_cells</code></b>
+                  (<code><span title="bool">bool</span></code>, default:
+                      <code>True</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>If True, automatically wraps plain strings/numbers in <code>Cell</code> objects.
+If False, assumes <code>children</code> are already valid HTML components. 
+Defaults to True.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>cell_styles</code></b>
+                  (<code>(<a class="autorefs autorefs-internal" title="tts_html_utils.core.components.list" href="../list/#tts_html_utils.core.components.list">list</a>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>A list of style dictionaries to apply to the generated cells. 
+Must match the length of <code>children</code>.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+<div class="doc doc-object doc-class">
+
+
+
+<h2 id="tts_html_utils.core.components.table.Superheader" class="doc doc-heading">
+            <code>Superheader</code>
+
+
+</h2>
+
+
+    <div class="doc doc-contents ">
+            <p class="doc doc-class-bases">
+              Bases: <code><a class="autorefs autorefs-internal" title="HtmlComponentSimple (tts_html_utils.core.components.base.HtmlComponentSimple)" href="../base/#tts_html_utils.core.components.base.HtmlComponentSimple">HtmlComponentSimple</a></code></p>
+
+
+
+        <p>A secondary header row that sits <em>above</em> the main column headers.</p>
+<p><strong>Concept:</strong>
+Often used for a table title or to group multiple columns under a single category.
+This element spans all columns (<code>colspan=100%</code>) by default.</p>
+
+
+<table class="field-list">
+  <colgroup>
+    <col class="field-name" />
+    <col class="field-body" />
+  </colgroup>
+  <tbody valign="top">
+    <tr class="field">
+      <th class="field-name">Parameters:</th>
+      <td class="field-body">
+        <ul class="first simple">
+            <li>
+              <b><code>text</code></b>
+                  (<code><span title="str">str</span></code>)
+              –
+              <div class="doc-md-description">
+                <p>The text to display in the superheader.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>collapsible</code></b>
+                  (<code><span title="bool">bool</span></code>, default:
+                      <code>False</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Enables accordion-style collapsing of the table body.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>default_closed</code></b>
+                  (<code><span title="bool">bool</span></code>, default:
+                      <code>False</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>If <code>collapsible</code> is True, this sets the initial state to closed.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>class_name</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>CSS classes.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>extra_class_name</code></b>
+                  (<code>(<span title="str">str</span>, optional)</code>, default:
+                      <code>None</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Additional CSS classes.</p>
+              </div>
+            </li>
+            <li>
+              <b><code>style</code></b>
+                  (<code>(<span title="dict">dict</span>, optional)</code>, default:
+                      <code>{}</code>
+)
+              –
+              <div class="doc-md-description">
+                <p>Inline CSS styles.</p>
+              </div>
+            </li>
+        </ul>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+
+
+
+
+<div class="doc doc-children">
+
+
+
+
+
+
+
+
+
+
+<div class="doc doc-object doc-function">
+
+
+<h3 id="tts_html_utils.core.components.table.Superheader.render_content" class="doc doc-heading">
+            <code class="highlight language-python"><span class="n">render_content</span><span class="p">()</span></code>
+
+</h3>
+
+
+    <div class="doc doc-contents ">
+
+        <p>Internal render hook.</p>
+
+
+    </div>
+
+</div>
+
+
+
+  </div>
+
+    </div>
+
+
+</div>
+
+
+
+
+  </div>
+
+    </div>
+
+</div><hr />
+<p><a href="https://github.com/NASA-JPL-Teamtools-Studio/tts_html_utils/blob/muszynsk/pin-tts-ci-cd-v0.3.6/docs/table.md" target="_blank" rel="noopener noreferrer">Edit/Comment on GitHub</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Footer Navigation">
+        <a href="../plot/" class="btn btn-neutral float-left" title="Plot"><span class="icon icon-circle-arrow-left"></span> Previous</a>
+        <a href="../text/" class="btn btn-neutral float-right" title="Text">Next <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Built with <a href="https://www.mkdocs.org/">MkDocs</a> using a <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> provided by <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versions">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+    
+      <span><a href="../plot/" style="color: #fcfcfc">&laquo; Previous</a></span>
+    
+    
+      <span><a href="../text/" style="color: #fcfcfc">Next &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+<style>
+.tts-version-selector { margin: 0.75em 0.809em; }
+.tts-version-selector label { display: block; font-size: 80%; color: #d9d9d9; margin-bottom: 0.25em; }
+.tts-version-selector select { width: 100%; }
+</style>
+<script>
+(function () {
+  var meta = document.querySelector('meta[name="tts-page-url"]');
+  var mount = document.querySelector('.wy-side-nav-search');
+  if (!meta || !mount || typeof fetch !== 'function') return;
+  var pageUrl = meta.getAttribute('content');
+  var path = window.location.pathname;
+  if (pageUrl && path.slice(-pageUrl.length) !== pageUrl) return;
+  var refBase = pageUrl ? path.slice(0, path.length - pageUrl.length) : path;
+  var parts = refBase.replace(/\/$/, '').split('/');
+  var currentFolder = parts.pop();
+  var rootUrl = parts.join('/') + '/';
+
+  fetch(rootUrl + 'manifest.json').then(function (response) {
+    if (!response.ok) throw new Error('no manifest');
+    return response.json();
+  }).then(function (manifest) {
+    var folders = Object.keys(manifest).sort(function (a, b) {
+      return manifest[a].ref.localeCompare(manifest[b].ref);
+    });
+    if (folders.indexOf(currentFolder) === -1) return;
+
+    var wrapper = document.createElement('div');
+    wrapper.className = 'tts-version-selector';
+    var label = document.createElement('label');
+    label.textContent = "Version";
+    var select = document.createElement('select');
+    select.setAttribute('aria-label', "Version");
+    folders.forEach(function (folder) {
+      var option = document.createElement('option');
+      option.value = folder;
+      option.textContent = manifest[folder].ref;
+      option.selected = folder === currentFolder;
+      select.appendChild(option);
+    });
+    select.addEventListener('change', function () {
+      var folder = select.value;
+      var indexUrl = rootUrl + folder + '/';
+      var target = indexUrl + pageUrl;
+      fetch(target, { method: 'HEAD' }).then(function (response) {
+        window.location.href = response.ok ? target : indexUrl;
+      }, function () {
+        window.location.href = indexUrl;
+      });
+    });
+    wrapper.appendChild(label);
+    wrapper.appendChild(select);
+    mount.appendChild(wrapper);
+  }).catch(function () {});
+})();
+</script>
+</body>
+</html>
