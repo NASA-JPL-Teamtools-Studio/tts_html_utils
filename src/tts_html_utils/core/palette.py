@@ -1,6 +1,19 @@
-from abc import ABC
+from abc import ABC, ABCMeta
 
-class ColorPalette(ABC):
+
+class _PaletteMeta(ABCMeta):
+    """Allow class-level subscripts such as EvrPalette['DIAGNOSTIC'] on Python 3.6.
+
+    Python 3.7+ does this with __class_getitem__, but 3.6 ignores that hook, so the
+    lookup lives on the metaclass instead. This is only needed for Python 3.6. Remove
+    it, and the metaclass argument on ColorPalette, once 3.6 is no longer supported.
+    """
+
+    def __getitem__(cls, name):
+        return cls()[name]
+
+
+class ColorPalette(ABC, metaclass=_PaletteMeta):
     NAME = None
     _instance = None
 
@@ -15,12 +28,6 @@ class ColorPalette(ABC):
             cls._instance.__init__()
         return cls._instance
         
-    @classmethod
-    def __class_getitem__(cls, key):
-        """Enable direct class subscription like VisDiffPalette['key']"""
-        instance = cls()
-        return instance[key]
-
     def __getattr__(self, name):
         # Essential: Check if the name exists in __dict__ first to avoid loops
         if name in self.colors:
